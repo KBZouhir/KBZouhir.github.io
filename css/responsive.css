@@ -1,0 +1,182 @@
+/* Composition shifts. Type size is fluid in the base tokens. */
+
+html,
+body {
+  overflow-x: clip;
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --gutter: clamp(1.15rem, 4vw, 2rem);
+    --section-y: clamp(4.5rem, 9vw, 6.5rem);
+  }
+}
+
+@media (max-width: 980px) {
+  .expertise__grid,
+  .about__grid,
+  .timeline li,
+  .tech__group,
+  .case__next {
+    grid-template-columns: 1fr;
+  }
+
+  .about__copy {
+    margin-left: 0;
+  }
+
+  .expertise__block {
+    min-height: 0;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --section-y: 4.25rem;
+    --step-display: clamp(4.25rem, 26vw, 8.5rem);
+    --step-headline: clamp(2.05rem, 9vw, 3rem);
+    --step-statement: clamp(1.45rem, 6.2vw, 2rem);
+    --nav-h: 3rem;
+  }
+
+  .btn {
+    min-height: 2.75rem;
+  }
+
+  .measure {
+    max-width: none;
+  }
+
+  .nav-open {
+    overflow: hidden;
+  }
+
+  .nav {
+    padding-inline: 0.85rem 0.3rem;
+  }
+
+  .nav__toggle {
+    display: grid;
+  }
+
+  .nav__cta--bar {
+    display: none;
+  }
+
+  .nav__panel {
+    display: none;
+    top: calc(100% + 0.55rem);
+    left: 0;
+    right: 0;
+    padding: 0.85rem;
+    transform: none;
+    border: 1px solid var(--line);
+    border-radius: 1.25rem;
+    background: #140a06;
+  }
+
+  .site-header.is-open .nav__panel {
+    display: grid;
+    gap: 0.35rem;
+  }
+
+  .nav__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+  }
+
+  .nav__link {
+    display: block;
+    padding: 0.55rem 0.2rem;
+    font-size: 1.05rem;
+  }
+
+  .nav__cta--menu {
+    display: inline-flex;
+    justify-self: start;
+    margin-top: 0.35rem;
+  }
+
+  .hero {
+    height: auto;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: calc(var(--header-offset, 4.5rem) + 1.25rem) var(--gutter) 2.5rem;
+  }
+
+  .hero__stage {
+    height: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__name {
+    font-size: clamp(4.4rem, 26vw, 7.5rem);
+  }
+
+  .hero__greeting {
+    position: static;
+    align-self: flex-start;
+    margin-bottom: 0.2rem;
+  }
+
+  .hero__name-wrap {
+    width: 100%;
+  }
+
+  .hero__portrait {
+    position: relative;
+    left: auto;
+    top: auto;
+    height: min(52vh, 420px);
+    width: auto;
+    max-width: 78%;
+    margin-top: -2.6rem;
+    translate: none;
+  }
+
+  .hero__bottom {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .hero__title {
+    max-width: 14ch;
+  }
+
+  .facts {
+    grid-template-columns: 1fr;
+  }
+
+  .work__grid,
+  .work__grid.is-masonry {
+    columns: 1;
+    grid-template-columns: 1fr;
+  }
+
+  .work__intro {
+    max-width: none;
+  }
+
+  .case__next a:last-child {
+    text-align: left;
+  }
+
+  .case__shots {
+    grid-template-columns: 1fr;
+  }
+}

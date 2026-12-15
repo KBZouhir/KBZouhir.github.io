@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980">
+  <defs>
+    <radialGradient id="glow" cx="62%" cy="12%" r="62%">
+      <stop offset="0%" stop-color="#C54A17" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#140A06" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="980" fill="#140A06"/>
+  <rect width="1400" height="980" fill="url(#glow)"/>
+  <g transform="translate(470 110)">
+    <rect width="460" height="760" rx="48" fill="#100803" stroke="rgba(255,255,255,0.12)"/>
+    <text x="36" y="92" fill="#F5F0E9" font-family="Arial Narrow, Impact, sans-serif" font-size="28" letter-spacing="2">ID VITAL</text>
+    <text x="36" y="128" fill="#F07832" font-family="Arial Narrow, Impact, sans-serif" font-size="22" letter-spacing="4">PRO</text>
+    <rect x="36" y="170" width="388" height="120" rx="18" fill="#1B0E08" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="56" y="198" width="180" height="12" rx="6" fill="#F5F0E9"/>
+    <rect x="56" y="224" width="240" height="8" rx="4" fill="#A99B91"/>
+    <rect x="36" y="314" width="186" height="150" rx="18" fill="#1B0E08"/>
+    <rect x="238" y="314" width="186" height="150" rx="18" fill="#F07832"/>
+    <rect x="36" y="490" width="388" height="56" rx="28" fill="#F5F0E9"/>
+  </g>
+</svg>

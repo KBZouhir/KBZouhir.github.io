@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <linearGradient id="shoulder" x1="450" y1="560" x2="450" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1A0C08"/>
+      <stop offset="0.62" stop-color="#1A0C08"/>
+      <stop offset="1" stop-color="#1A0C08" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="head" cx="0.38" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#F0C09A"/>
+      <stop offset="0.42" stop-color="#C4845C"/>
+      <stop offset="1" stop-color="#7A4632"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="300" y1="140" x2="620" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3A2016"/>
+      <stop offset="1" stop-color="#140A07"/>
+    </linearGradient>
+    <radialGradient id="rim" cx="0.15" cy="0.4" r="0.55">
+      <stop offset="0" stop-color="#F07832" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F07832" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M120 820C230 640 320 575 450 575s230 68 350 250l70 375H70L120 820Z" fill="url(#shoulder)"/>
+  <path d="M378 545h144l36 108H342l36-108Z" fill="#A86A48"/>
+  <ellipse cx="450" cy="360" rx="176" ry="208" fill="url(#head)"/>
+  <ellipse cx="450" cy="360" rx="176" ry="208" fill="url(#rim)"/>
+  <path d="M286 348c8-150 78-214 164-214 108 0 176 78 184 196-28-78-92-124-184-118-86 6-140 62-164 136Z" fill="url(#hair)"/>
+  <path d="M292 390c18 36 8 78-22 96 34-8 62 10 74 42-46-10-86-46-52-138Z" fill="#2A140E"/>
+  <path d="M300 250c40-20 90-8 120 24" stroke="#F2C4A4" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round"/>
+</svg>

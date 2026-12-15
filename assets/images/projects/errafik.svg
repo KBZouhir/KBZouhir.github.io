@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980">
+  <defs>
+    <radialGradient id="glow" cx="28%" cy="8%" r="68%">
+      <stop offset="0%" stop-color="#F07832" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#140A06" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="980" fill="#140A06"/>
+  <rect width="1400" height="980" fill="url(#glow)"/>
+  <g transform="translate(180 180)">
+    <rect width="1040" height="620" rx="28" fill="#100803" stroke="rgba(255,255,255,0.12)"/>
+    <text x="48" y="90" fill="#F5F0E9" font-family="Arial Narrow, Impact, sans-serif" font-size="42" letter-spacing="3">ERRAFIK</text>
+    <rect x="48" y="140" width="560" height="400" rx="20" fill="#1B0E08"/>
+    <rect x="78" y="180" width="220" height="14" rx="7" fill="#F07832"/>
+    <rect x="78" y="214" width="380" height="8" rx="4" fill="#A99B91"/>
+    <rect x="78" y="280" width="160" height="48" rx="24" fill="#F07832"/>
+    <rect x="640" y="140" width="352" height="190" rx="20" fill="#1B0E08" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="640" y="350" width="352" height="190" rx="20" fill="#1B0E08" stroke="rgba(255,255,255,0.12)"/>
+  </g>
+</svg>

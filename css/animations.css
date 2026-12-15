@@ -1,0 +1,86 @@
+/* Motion tokens, entrance, and the reduced-motion gate. */
+
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 180ms;
+  --duration: 460ms;
+  --duration-slow: 900ms;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal].is-visible {
+    animation: rise var(--duration) var(--ease-out) both;
+    animation-delay: var(--reveal-delay, 0ms);
+  }
+
+  .hero__name {
+    animation: hero-in 1s var(--ease-out) both;
+  }
+
+  .hero__portrait {
+    animation: portrait-in 1.15s var(--ease-out) 0.12s both;
+  }
+
+  .hero__copy,
+  .hero__card {
+    animation: rise 0.9s var(--ease-out) 0.2s both;
+  }
+
+  .marquee__track {
+    animation: marquee 32s linear infinite;
+  }
+}
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.4rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes portrait-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(1.15rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .marquee__track {
+    animation: none !important;
+  }
+}

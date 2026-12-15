@@ -1,0 +1,15 @@
+Latin subsets packaged with this site. Each family is licensed under the SIL Open Font License, Version 1.1.
+
+Inter
+Copyright 2016 The Inter Project Authors
+https://github.com/rsms/inter
+
+Barlow Condensed
+Copyright 2017 The Barlow Project Authors
+https://github.com/googlefonts/barlow
+
+Bebas Neue
+Copyright 2010 The Bebas Neue Project Authors
+https://github.com/googlefonts/bebas-neue
+
+Full license text: https://openfontlicense.org
