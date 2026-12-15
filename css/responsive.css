@@ -44,6 +44,7 @@ body {
   }
   .hero {
     padding: 140px 0 2.5rem 10px !important;
+    min-height: 1000px!important;
   }
   .hero__copy {
     padding: 0px 10px !important;
