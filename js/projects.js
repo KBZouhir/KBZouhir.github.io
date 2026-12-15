@@ -167,8 +167,8 @@
       "I design and build digital experiences, bridging the gap between design and development.",
     socials: [
       { label: "Email", href: "mailto:zouhir.kba@gmail.com" },
-      { label: "LinkedIn", href: "" },
-      { label: "GitHub", href: "" },
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/kouider-bouabdallah-zouhir-75382a19a/" },
+      { label: "GitHub", href: "https://github.com/KBZouhir" },
       { label: "Behance", href: "" }
     ]
   };
